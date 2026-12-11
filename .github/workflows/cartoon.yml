@@ -76,6 +76,7 @@ jobs:
       - name: assemble
         run: |
           ls frames | wc -l
+          M=$(python3 -c "import json;print(json.load(open('job.json')).get('master',''))"); [ -n "$M" ] && export MASTER=$M; echo "master=${MASTER:-auto}"
           mkdir -p release
           for row in $(python3 -c "import json;[print(l['lang']+':'+l['file']) for l in json.load(open('job.json'))['langs']]"); do
             L=${row%%:*}; F=${row#*:}
