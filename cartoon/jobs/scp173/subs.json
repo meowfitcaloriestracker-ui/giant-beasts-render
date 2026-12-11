@@ -1,0 +1,20 @@
+{"th": [
+ [["มี{รูปปั้น}ตัวหนึ่ง", ""], ["ที่[ฆ่าคน]ได้", ""], ["แต่ไม่เคยมีใคร{เห็นมันขยับ}เลย", ""]],
+ [["ในเรื่องแต่งชื่อดังของ{สถาบัน SCP}", ""], ["มันถูกขังไว้ใน{ห้องปิดตาย}", ""], ["ชื่อของมันคือ [SCP-173]", ""]],
+ [["มันทำจาก{คอนกรีต}กับ{เหล็กเส้น}", ""], ["มีรอย{สีสเปรย์}เลอะเต็มตัว", ""], ["ดูเหมือนงานศิลปะธรรมดาๆ", ""]],
+ [["ตราบใดที่มีคน{จ้อง}มันอยู่", ""], ["มันจะ{นิ่งเหมือนหิน}", ""], ["แต่ถ้าทุกคน[ละสายตา]", ""], ["แม้แต่{วินาทีเดียว}", ""]],
+ [["มันจะมา[อยู่ตรงหน้าคุณ]", ""], ["เร็วกว่าที่ตาจะมองทัน", ""]],
+ [["กฎของห้องนี้จึง{เข้มมาก}", ""], ["ต้องเข้าไปอย่างน้อย{สามคน}", ""], ["และ{สองคน}ต้องจ้องมันตลอดเวลา", ""]],
+ [["ก่อนจะ{กะพริบตา}", ""], ["ต้องตะโกนบอกเพื่อนทุกครั้ง", ""]],
+ [["ว่าแต่...", ""], ["คุณเพิ่ง[กะพริบตา]ไปใช่ไหม", ""]]
+],
+"en": [
+ [["There's a {statue} that can [kill you].", ""], ["And nobody has ever {seen it move}.", ""]],
+ [["In the famous {SCP stories},", ""], ["it's locked in a {sealed room}.", ""], ["Its name is [SCP-173].", ""]],
+ [["It's made of {concrete} and {rebar},", ""], ["splashed with {spray paint}.", ""], ["It looks like junk art.", ""]],
+ [["As long as someone is {watching} it,", ""], ["it's just {stone}.", ""], ["But if everyone [looks away],", ""], ["even for a {second},", ""]],
+ [["it's [right in front of you],", ""], ["faster than your eyes can follow.", ""]],
+ [["So the room has {strict rules}.", ""], ["At least {three people} go in.", ""], ["Two of them {never stop staring}.", ""]],
+ [["And before anyone {blinks},", ""], ["they shout it out. Every time.", ""]],
+ [["By the way...", ""], ["you just [blinked], didn't you?", ""]]
+], "_anchors": {}}

@@ -1,0 +1,91 @@
+name: cartoon
+# Push cartoon/jobs/<id>/ (or run manually with a job id) -> 16 runners render frames -> assemble TH/EN -> Release
+on:
+  push:
+    paths: ['cartoon/jobs/**']
+  workflow_dispatch:
+    inputs:
+      job: { description: 'folder name under cartoon/jobs/', required: true }
+
+permissions:
+  contents: write
+
+env:
+  NSLICES: 16
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      job: ${{ steps.pick.outputs.job }}
+      total: ${{ steps.pick.outputs.total }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.job }}" ]; then J="${{ github.event.inputs.job }}"; else
+            J=$(git diff --name-only HEAD~1 HEAD | grep -E '^cartoon/jobs/[^/]+/' | cut -d/ -f3 | sort -u | head -1); fi
+          T=$(python3 -c "import json;import sys;sys.path.insert(0,'cartoon/jobs/$J');import remap;t=json.load(open('cartoon/jobs/$J/timings.json'));print(t[remap.master(t)]['frames'])")
+          echo "job=$J" >> "$GITHUB_OUTPUT"; echo "total=$T" >> "$GITHUB_OUTPUT"; echo "JOB=$J TOTAL=$T"
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        slice: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    defaults:
+      run: { working-directory: 'cartoon/jobs/${{ needs.prep.outputs.job }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: playwright
+        run: npm i --no-save --no-audit --no-fund playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: render slice
+        run: |
+          T=${{ needs.prep.outputs.total }}; S=${{ matrix.slice }}; N=$NSLICES
+          A=$(( T * S / N )); B=$(( T * (S + 1) / N - 1 ))
+          RES=$(python3 -c "import json;print(json.load(open('job.json')).get('res',1080))")
+          echo "frames $A-$B at $RES"
+          RES=$RES node render.mjs frames "$A-$B"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.slice }}
+          path: cartoon/jobs/${{ needs.prep.outputs.job }}/frames
+          retention-days: 2
+
+  merge:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: 'cartoon/jobs/${{ needs.prep.outputs.job }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'frames-*', path: 'cartoon/jobs/${{ needs.prep.outputs.job }}/frames', merge-multiple: true }
+      - name: tools
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install --quiet numpy pillow
+      - name: assemble
+        run: |
+          ls frames | wc -l
+          mkdir -p release
+          for row in $(python3 -c "import json;[print(l['lang']+':'+l['file']) for l in json.load(open('job.json'))['langs']]"); do
+            L=${row%%:*}; F=${row#*:}
+            bash assemble.sh "$L" "$F"
+            cp "out/$F.mp4" release/
+            [ -f "cover_$L.jpg" ] && cp "cover_$L.jpg" "release/${F}_cover.jpg" || true
+          done
+          [ -f captions.txt ] && cp captions.txt release/captions.txt || true
+          cp out/qa_*.jpg release/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with: { name: result, path: 'cartoon/jobs/${{ needs.prep.outputs.job }}/release', retention-days: 7 }
+      - name: release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          TAG="cartoon-${{ needs.prep.outputs.job }}-${{ github.run_number }}"
+          gh release create "$TAG" release/* --title "$TAG" --notes "Cartoon short rendered by GitHub Actions run ${{ github.run_id }}"
