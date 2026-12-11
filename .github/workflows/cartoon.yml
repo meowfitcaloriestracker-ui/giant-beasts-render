@@ -50,7 +50,10 @@ jobs:
           A=$(( T * S / N )); B=$(( T * (S + 1) / N - 1 ))
           RES=$(python3 -c "import json;print(json.load(open('job.json')).get('res',1080))")
           echo "frames $A-$B at $RES"
-          RES=$RES node render.mjs frames "$A-$B"
+          M=$(( (A + B) / 2 ))   # 2 renderers per 4-core runner
+          RES=$RES node render.mjs frames "$A-$M" & P1=$!
+          RES=$RES node render.mjs frames "$((M + 1))-$B" & P2=$!
+          wait $P1 && wait $P2
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ matrix.slice }}
