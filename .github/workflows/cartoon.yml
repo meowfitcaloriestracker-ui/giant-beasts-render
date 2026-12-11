@@ -26,7 +26,7 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.job }}" ]; then J="${{ github.event.inputs.job }}"; else
             J=$(git diff --name-only HEAD~1 HEAD | grep -E '^cartoon/jobs/[^/]+/' | cut -d/ -f3 | sort -u | head -1); fi
-          T=$(python3 -c "import json;import sys;sys.path.insert(0,'cartoon/jobs/$J');import remap;t=json.load(open('cartoon/jobs/$J/timings.json'));print(t[remap.master(t)]['frames'])")
+          T=$(grep -o 'TOTAL = [0-9]*' cartoon/jobs/$J/web/tm.js | grep -o '[0-9]*')
           echo "job=$J" >> "$GITHUB_OUTPUT"; echo "total=$T" >> "$GITHUB_OUTPUT"; echo "JOB=$J TOTAL=$T"
 
   render:
