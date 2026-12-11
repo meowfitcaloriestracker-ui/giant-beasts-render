@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}
+@font-face{font-family:K;src:url(../fonts/Kanit-ExtraBold.ttf)}@font-face{font-family:KB;src:url(../fonts/Kanit-Bold.ttf)}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>window.addEventListener('error',e=>{window.err=String(e.message);console.log('ERR '+e.message)});</script>
+<script type="module">
+// Outro end card: mascot waves + talks (mouth from window.CFG.amp, 30 values/s), "subscribe" button pops, confetti.
+// CFG = { lang:'th'|'en', frames, amp:[0..1], name:'ประวัติศาสตร์ฮาๆ', bg1, bg2, dark }  dark=1 (DARK=1 env): horror/mystery look — dark red-black bg, flicker, nervous orange-jumpsuit host, falling ash instead of confetti
+import * as T from './toon.js';
+const c = document.getElementById('c'), g = c.getContext('2d');
+const card = document.createElement('canvas'); card.width = 1200; card.height = 2000; const cg = card.getContext('2d');
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const back = (t) => { t = clamp(t); const k = 1.7; return 1 + (k + 1) * Math.pow(t - 1, 3) + k * Math.pow(t - 1, 2); };
+const rnd = (i) => { const x = Math.sin(i * 127.1) * 43758.5453; return x - Math.floor(x); };
+let lastKey = '';
+window.renderFrame = async (f) => {
+  await document.fonts.ready;
+  const C = window.CFG, th = C.lang === 'th', t = f / 30;
+  // background: radial gradient + slowly turning rays
+  const D = !!C.dark; const fl = D && (f % 53 < 2 || f % 97 === 5) ? 0.55 : 1;
+  const bg = g.createRadialGradient(540, 820, 50, 540, 820, 1300); bg.addColorStop(0, C.bg1 || (D ? '#4a1a22' : '#ffd86b')); bg.addColorStop(1, C.bg2 || (D ? '#06060a' : '#ff8a3d'));
+  g.fillStyle = bg; g.fillRect(0, 0, 1080, 1920);
+  g.save(); g.translate(540, 820); g.rotate(t * 0.25); g.fillStyle = D ? 'rgba(255,255,255,0.035)' : 'rgba(255,255,255,0.13)';
+  for (let k = 0; k < 14; k++) { g.rotate(Math.PI * 2 / 14); g.beginPath(); g.moveTo(0, 0); g.lineTo(-90, -1500); g.lineTo(90, -1500); g.fill(); } g.restore();
+  // mascot card (600x1000 design -> drawn ~1.55x)
+  const a = C.amp[f] || 0, expr = D ? (a > 0.4 ? 'shock' : 'nervous') : a > 0.55 ? 'laugh' : a > 0.22 ? 'relief_open' : 'smile';
+  const wave = Math.sin(t * 9) > 0 ? 'wave' : 'up';
+  const blink = (f % 70) < 3 ? 1 : 0, bob = Math.round(6 * Math.sin(t * 5)) / 1000;
+  const key = [expr, wave, blink, bob].join();
+  if (key !== lastKey) { lastKey = key; cg.setTransform(1, 0, 0, 1, 0, 0); cg.clearRect(0, 0, 1200, 2000); cg.setTransform(2, 0, 0, 2, 0, 0);
+    T.romanFront(new T.Pen(cg), D ? { tunic: '#ec7a2c', pants: '#ec7a2c', skin: '#e0ac80', hair: '#2a1d16', style: 'buzz', shoes: '#2a2a2a', badge: '#1e1e28' } : 'mascot', { seed: D ? 3 : 77, expr, L: D ? 'hang' : 'hip', R: D ? (Math.sin(t * 4) > 0 ? 'wave' : 'up') : wave, wv: t * (D ? 4 : 8), blink, bob, notepad: false }); }
+  const pop = back(t / 0.45), S = 1.0 * pop;
+  g.save(); g.translate(540, 1905); g.scale(S, S); g.rotate(0.04 * Math.sin(t * 3)); g.drawImage(card, -380, -1265, 760, 1265); g.restore();
+  // channel name at top
+  const tIn = back((t - 0.15) / 0.4);
+  g.save(); g.translate(540, 250); g.scale(tIn, tIn); g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `${th ? 96 : 92}px K`; g.lineWidth = 22; g.strokeStyle = '#1b1420'; g.lineJoin = 'round';
+  const nm = C.name || (th ? 'ประวัติศาสตร์ฮาๆ' : 'Funny History'); g.strokeText(nm, 0, 0); g.fillStyle = '#fff'; g.fillText(nm, 0, 0); g.restore();
+  // subscribe pill + bell, pops at 0.6 s, pulses
+  const bIn = back((t - 0.6) / 0.45), pulse = 1 + 0.05 * Math.sin(t * 7) * (t > 1.1 ? 1 : 0);
+  g.save(); g.translate(540, 470); g.scale(bIn * pulse, bIn * pulse);
+  const txt = th ? 'กดติดตาม' : 'SUBSCRIBE'; g.font = `${th ? 92 : 86}px K`; const w = g.measureText(txt).width + 190;
+  g.fillStyle = '#1b1420'; g.beginPath(); g.roundRect(-w / 2 - 8, -78, w + 16, 168, 84); g.fill();
+  g.fillStyle = '#e8322f'; g.beginPath(); g.roundRect(-w / 2, -70, w, 152, 76); g.fill();
+  g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, -40, 8);
+  // bell (swings)
+  g.save(); g.translate(w / 2 - 80, 4); g.rotate(0.35 * Math.sin(t * 12) * clamp((t - 1.0) * 2)); g.fillStyle = '#ffd24a'; g.strokeStyle = '#1b1420'; g.lineWidth = 7;
+  g.beginPath(); g.moveTo(-34, 30); g.quadraticCurveTo(-34, -42, 0, -46); g.quadraticCurveTo(34, -42, 34, 30); g.lineTo(44, 40); g.lineTo(-44, 40); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.arc(0, 50, 11, 0, 6.3); g.fill(); g.stroke(); g.restore();
+  g.restore();
+  // small line under the button
+  const sIn = clamp((t - 1.0) / 0.3);
+  g.globalAlpha = sIn; g.font = `${th ? 54 : 50}px KB`; g.textAlign = 'center'; g.lineWidth = 12; g.strokeStyle = '#1b1420';
+  const sub = th ? 'แล้วกดกระดิ่ง ไม่พลาดตอนใหม่!' : 'and hit the bell for the next one!'; g.strokeText(sub, 540, 640); g.fillStyle = '#fff'; g.fillText(sub, 540, 640); g.globalAlpha = 1;
+  if (D) { // falling ash + flicker + vignette instead of confetti
+    for (let i = 0; i < 90; i++) { const x = (rnd(i) * 1180 + 40 * Math.sin(t + i)) % 1080, y = ((rnd(i + 7) * 1920 + t * (60 + 90 * rnd(i + 2))) % 1920); g.fillStyle = `rgba(200,190,190,${0.25 + 0.4 * rnd(i + 4)})`; g.beginPath(); g.arc(x, y, 2 + 4 * rnd(i + 1), 0, 6.3); g.fill(); }
+    const v = g.createRadialGradient(540, 960, 400, 540, 960, 1200); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.7)'); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+    if (fl < 1) { g.fillStyle = `rgba(0,0,0,${1 - fl})`; g.fillRect(0, 0, 1080, 1920); }
+    return true; }
+  // confetti
+  const cols = ['#ffffff', '#e8322f', '#2f7fd0', '#3fbf6a', '#ffd24a'];
+  for (let i = 0; i < 70; i++) { const st = rnd(i) * 0.6 + 0.55, life = t - st; if (life < 0) continue;
+    const x = 540 + (rnd(i + 3) - 0.5) * 1300 * Math.min(1, life * 1.6), y = 470 - 700 * life * (1.2 + rnd(i + 5)) + 900 * life * life;
+    g.save(); g.translate(x, y); g.rotate(life * 8 * (rnd(i + 9) - 0.5)); g.fillStyle = cols[i % 5]; g.fillRect(-11, -6, 22, 12); g.restore(); }
+  return true;
+};
+window.ready = true;
+</script></body></html>

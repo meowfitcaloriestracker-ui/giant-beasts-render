@@ -1,0 +1,100 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Kanit ExtraBold,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,11,5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.54,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}There's {\c&HFFFFFF&}an {\c&HFFFFFF&}old
+Dialogue: 0,0:00:00.54,0:00:01.04,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}man
+Dialogue: 0,0:00:01.28,0:00:01.77,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}who {\c&H2CD9FF&}walks
+Dialogue: 0,0:00:01.77,0:00:02.79,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}through {\c&H2CD9FF&}walls,
+Dialogue: 0,0:00:02.79,0:00:03.57,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}everything
+Dialogue: 0,0:00:03.57,0:00:04.17,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}he {\c&HFFFFFF&}touches
+Dialogue: 0,0:00:04.45,0:00:05.04,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}rots.
+Dialogue: 0,0:00:05.62,0:00:07.01,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He's {\c&HFFFFFF&}SCP-106.
+Dialogue: 0,0:00:07.01,0:00:07.26,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}The {\c&H2CD9FF&}Old {\c&H2CD9FF&}Man.
+Dialogue: 0,0:00:07.59,0:00:09.00,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Keter {\c&HFFFFFF&}class.
+Dialogue: 0,0:00:09.33,0:00:09.66,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}Maximum
+Dialogue: 0,0:00:09.66,0:00:10.32,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}danger.
+Dialogue: 0,0:00:10.86,0:00:11.96,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}His {\c&HFFFFFF&}body {\c&HFFFFFF&}looks
+Dialogue: 0,0:00:11.96,0:00:12.99,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}like {\c&HFFFFFF&}a {\c&HFFFFFF&}rotting
+Dialogue: 0,0:00:12.99,0:00:13.59,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}corpse,
+Dialogue: 0,0:00:13.59,0:00:13.86,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}his {\c&HFFFFFF&}skin {\c&HFFFFFF&}slick
+Dialogue: 0,0:00:13.86,0:00:14.12,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}black, {\c&HFFFFFF&}like
+Dialogue: 0,0:00:14.12,0:00:14.83,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}living {\c&H2CD9FF&}tar.
+Dialogue: 0,0:00:15.40,0:00:16.34,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}One {\c&HFFFFFF&}touch
+Dialogue: 0,0:00:16.34,0:00:16.92,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}on {\c&HFFFFFF&}steel,
+Dialogue: 0,0:00:16.92,0:00:17.49,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}concrete {\c&HFFFFFF&}or
+Dialogue: 0,0:00:17.49,0:00:17.89,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}wood,
+Dialogue: 0,0:00:17.89,0:00:18.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}within
+Dialogue: 0,0:00:18.72,0:00:19.76,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}seconds
+Dialogue: 0,0:00:19.76,0:00:20.53,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}it {\c&H3A4AFF&}crumbles {\c&H3A4AFF&}to
+Dialogue: 0,0:00:20.53,0:00:20.83,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}dust.
+Dialogue: 0,0:00:21.43,0:00:22.08,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}sinks {\c&HFFFFFF&}into
+Dialogue: 0,0:00:22.08,0:00:22.52,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&HFFFFFF&}floor
+Dialogue: 0,0:00:22.79,0:00:23.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}steps {\c&HFFFFFF&}out
+Dialogue: 0,0:00:23.36,0:00:23.93,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}of {\c&HFFFFFF&}a {\c&HFFFFFF&}wall
+Dialogue: 0,0:00:23.93,0:00:24.50,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}across {\c&HFFFFFF&}the
+Dialogue: 0,0:00:24.50,0:00:24.80,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}room,
+Dialogue: 0,0:00:25.14,0:00:26.33,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}leaving {\c&HFFFFFF&}only {\c&HFFFFFF&}a
+Dialogue: 0,0:00:26.33,0:00:27.29,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}black, {\c&H2CD9FF&}slimy
+Dialogue: 0,0:00:27.29,0:00:27.49,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}stain.
+Dialogue: 0,0:00:28.08,0:00:28.84,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Under {\c&HFFFFFF&}that
+Dialogue: 0,0:00:28.84,0:00:29.07,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}stain
+Dialogue: 0,0:00:29.39,0:00:29.98,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&HFFFFFF&}his {\c&H2CD9FF&}pocket
+Dialogue: 0,0:00:29.98,0:00:30.73,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}dimension,
+Dialogue: 0,0:00:30.73,0:00:31.82,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&HFFFFFF&}private {\c&HFFFFFF&}world
+Dialogue: 0,0:00:31.82,0:00:32.79,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}of {\c&HFFFFFF&}endless
+Dialogue: 0,0:00:32.79,0:00:33.11,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}hallways.
+Dialogue: 0,0:00:33.53,0:00:33.96,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Anyone {\c&HFFFFFF&}he {\c&HFFFFFF&}drags
+Dialogue: 0,0:00:33.96,0:00:34.84,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}down {\c&HFFFFFF&}there
+Dialogue: 0,0:00:34.84,0:00:35.55,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}gets {\c&HFFFFFF&}lost.
+Dialogue: 0,0:00:35.93,0:00:36.56,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Some {\c&HFFFFFF&}of {\c&HFFFFFF&}them
+Dialogue: 0,0:00:36.56,0:00:37.09,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}never {\c&H3A4AFF&}come
+Dialogue: 0,0:00:37.09,0:00:37.27,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}back.
+Dialogue: 0,0:00:37.83,0:00:38.35,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}The {\c&HFFFFFF&}scariest
+Dialogue: 0,0:00:38.35,0:00:38.68,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}part?
+Dialogue: 0,0:00:39.01,0:00:39.16,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}doesn't {\c&HFFFFFF&}hunt
+Dialogue: 0,0:00:39.16,0:00:39.30,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}because {\c&HFFFFFF&}he's
+Dialogue: 0,0:00:39.30,0:00:39.78,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}hungry.
+Dialogue: 0,0:00:39.78,0:00:40.85,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}hunts
+Dialogue: 0,0:00:41.16,0:00:41.95,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}because {\c&H3A4AFF&}he
+Dialogue: 0,0:00:41.95,0:00:42.58,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}wants {\c&H3A4AFF&}to.
+Dialogue: 0,0:00:43.09,0:00:43.88,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}prefers
+Dialogue: 0,0:00:43.88,0:00:44.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}young {\c&HFFFFFF&}victims,
+Dialogue: 0,0:00:45.00,0:00:45.37,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}keeps {\c&HFFFFFF&}them
+Dialogue: 0,0:00:45.37,0:00:46.28,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}in {\c&HFFFFFF&}that {\c&HFFFFFF&}world
+Dialogue: 0,0:00:46.28,0:00:46.74,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}for {\c&H2CD9FF&}a {\c&H2CD9FF&}very
+Dialogue: 0,0:00:46.74,0:00:47.29,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}long {\c&H2CD9FF&}time.
+Dialogue: 0,0:00:47.85,0:00:48.31,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}The {\c&HFFFFFF&}Foundation
+Dialogue: 0,0:00:48.31,0:00:49.07,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}built {\c&HFFFFFF&}a {\c&HFFFFFF&}special
+Dialogue: 0,0:00:49.07,0:00:50.04,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}cell,
+Dialogue: 0,0:00:50.04,0:00:50.78,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}layer {\c&H2CD9FF&}upon
+Dialogue: 0,0:00:50.78,0:00:51.12,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}layer,
+Dialogue: 0,0:00:51.38,0:00:51.98,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}so {\c&HFFFFFF&}he {\c&HFFFFFF&}can't
+Dialogue: 0,0:00:51.98,0:00:52.28,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}sink {\c&HFFFFFF&}his {\c&HFFFFFF&}way
+Dialogue: 0,0:00:52.28,0:00:52.87,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}out.
+Dialogue: 0,0:00:53.48,0:00:53.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&H2CD9FF&}still
+Dialogue: 0,0:00:53.72,0:00:54.30,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}escapes.
+Dialogue: 0,0:00:54.61,0:00:55.03,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}And {\c&HFFFFFF&}the {\c&HFFFFFF&}only
+Dialogue: 0,0:00:55.03,0:00:56.03,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}way {\c&HFFFFFF&}to {\c&HFFFFFF&}lure
+Dialogue: 0,0:00:56.03,0:00:56.45,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}him {\c&HFFFFFF&}back
+Dialogue: 0,0:00:56.45,0:00:57.35,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&HFFFFFF&}the {\c&HFFFFFF&}sound
+Dialogue: 0,0:00:57.70,0:00:58.20,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}of {\c&HFFFFFF&}a {\c&H3A4AFF&}human
+Dialogue: 0,0:00:58.20,0:00:58.66,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}scream.
+Dialogue: 0,0:00:59.22,0:00:59.45,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}So {\c&HFFFFFF&}tonight,
+Dialogue: 0,0:00:59.45,0:01:00.59,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}before {\c&HFFFFFF&}bed,
+Dialogue: 0,0:01:00.59,0:01:01.09,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}if {\c&HFFFFFF&}you {\c&HFFFFFF&}see
+Dialogue: 0,0:01:01.09,0:01:01.60,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&H2CD9FF&}black {\c&H2CD9FF&}stain
+Dialogue: 0,0:01:01.60,0:01:02.38,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}on {\c&H2CD9FF&}your {\c&H2CD9FF&}wall,
+Dialogue: 0,0:01:02.38,0:01:02.59,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}don't {\c&HFFFFFF&}go {\c&HFFFFFF&}near
+Dialogue: 0,0:01:02.59,0:01:03.16,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}it.
+Dialogue: 0,0:01:03.51,0:01:03.92,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}might {\c&HFFFFFF&}be
+Dialogue: 0,0:01:03.92,0:01:04.43,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}watching {\c&H3A4AFF&}you.
