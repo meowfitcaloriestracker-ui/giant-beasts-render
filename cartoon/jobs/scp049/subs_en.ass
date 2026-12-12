@@ -1,0 +1,96 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Kanit ExtraBold,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,11,5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:00.59,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}There's {\c&HFFFFFF&}a
+Dialogue: 0,0:00:00.59,0:00:01.07,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}doctor
+Dialogue: 0,0:00:01.07,0:00:01.33,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}whose {\c&HFFFFFF&}touch,
+Dialogue: 0,0:00:01.33,0:00:02.06,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}just {\c&H2CD9FF&}once,
+Dialogue: 0,0:00:02.06,0:00:02.61,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}means {\c&HFFFFFF&}the
+Dialogue: 0,0:00:02.61,0:00:03.69,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}person
+Dialogue: 0,0:00:03.69,0:00:04.15,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}dies
+Dialogue: 0,0:00:04.15,0:00:04.75,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}instantly.
+Dialogue: 0,0:00:05.40,0:00:06.45,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He's {\c&HFFFFFF&}SCP-049.
+Dialogue: 0,0:00:06.45,0:00:06.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}The {\c&H2CD9FF&}Plague
+Dialogue: 0,0:00:06.72,0:00:07.39,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}Doctor.
+Dialogue: 0,0:00:07.73,0:00:08.99,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Almost {\c&H2CD9FF&}two
+Dialogue: 0,0:00:08.99,0:00:10.14,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}meters {\c&HFFFFFF&}tall.
+Dialogue: 0,0:00:10.43,0:00:11.30,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Euclid {\c&HFFFFFF&}class.
+Dialogue: 0,0:00:11.85,0:00:12.38,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}wears {\c&HFFFFFF&}a
+Dialogue: 0,0:00:12.38,0:00:13.05,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}beaked {\c&HFFFFFF&}maskand
+Dialogue: 0,0:00:13.05,0:00:14.16,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&HFFFFFF&}black {\c&HFFFFFF&}robe,
+Dialogue: 0,0:00:14.47,0:00:14.79,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}but {\c&HFFFFFF&}here's {\c&HFFFFFF&}the
+Dialogue: 0,0:00:14.79,0:00:15.64,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}creepy {\c&HFFFFFF&}part:
+Dialogue: 0,0:00:16.06,0:00:16.30,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}they're {\c&H3A4AFF&}not
+Dialogue: 0,0:00:16.30,0:00:16.98,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}clothes.
+Dialogue: 0,0:00:17.29,0:00:17.50,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}They {\c&H2CD9FF&}grew {\c&H2CD9FF&}out
+Dialogue: 0,0:00:17.50,0:00:17.71,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}of {\c&H2CD9FF&}his {\c&H2CD9FF&}own
+Dialogue: 0,0:00:17.71,0:00:18.39,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}body.
+Dialogue: 0,0:00:19.02,0:00:19.57,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}He {\c&HFFFFFF&}speaks {\c&HFFFFFF&}very
+Dialogue: 0,0:00:19.57,0:00:20.39,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}politely,
+Dialogue: 0,0:00:20.60,0:00:21.32,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&HFFFFFF&}calls
+Dialogue: 0,0:00:21.32,0:00:21.48,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}everyone
+Dialogue: 0,0:00:21.72,0:00:22.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}"good {\c&H2CD9FF&}doctor."
+Dialogue: 0,0:00:22.89,0:00:23.84,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}But {\c&HFFFFFF&}he {\c&HFFFFFF&}believes
+Dialogue: 0,0:00:23.84,0:00:24.91,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}almost {\c&H2CD9FF&}every
+Dialogue: 0,0:00:24.91,0:00:25.29,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}human
+Dialogue: 0,0:00:25.55,0:00:26.23,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&HFFFFFF&}infected
+Dialogue: 0,0:00:26.23,0:00:27.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}with {\c&HFFFFFF&}a {\c&HFFFFFF&}disease
+Dialogue: 0,0:00:27.36,0:00:27.77,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}called {\c&H3A4AFF&}the
+Dialogue: 0,0:00:27.77,0:00:28.37,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}Pestilence.
+Dialogue: 0,0:00:28.92,0:00:29.31,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}No {\c&HFFFFFF&}one {\c&HFFFFFF&}has
+Dialogue: 0,0:00:29.31,0:00:30.14,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ever {\c&HFFFFFF&}found {\c&HFFFFFF&}this
+Dialogue: 0,0:00:30.14,0:00:30.97,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}disease,
+Dialogue: 0,0:00:30.97,0:00:31.77,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}but {\c&HFFFFFF&}he {\c&HFFFFFF&}says
+Dialogue: 0,0:00:31.77,0:00:32.37,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}he {\c&HFFFFFF&}can {\c&H2CD9FF&}sense
+Dialogue: 0,0:00:32.37,0:00:32.57,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}it.
+Dialogue: 0,0:00:33.16,0:00:33.82,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}And {\c&HFFFFFF&}his {\c&HFFFFFF&}cure?
+Dialogue: 0,0:00:34.11,0:00:34.67,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}One {\c&H2CD9FF&}touch {\c&HFFFFFF&}on
+Dialogue: 0,0:00:34.67,0:00:35.35,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&HFFFFFF&}patient,
+Dialogue: 0,0:00:35.35,0:00:35.82,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&H3A4AFF&}the {\c&H3A4AFF&}heart
+Dialogue: 0,0:00:35.82,0:00:36.87,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}stops
+Dialogue: 0,0:00:36.87,0:00:37.28,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}instantly.
+Dialogue: 0,0:00:37.92,0:00:38.64,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Then {\c&HFFFFFF&}he {\c&HFFFFFF&}opens
+Dialogue: 0,0:00:38.64,0:00:39.17,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}his {\c&H2CD9FF&}doctor's
+Dialogue: 0,0:00:39.17,0:00:39.64,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}bag
+Dialogue: 0,0:00:39.64,0:00:40.42,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}and {\c&H3A4AFF&}operates {\c&H3A4AFF&}on
+Dialogue: 0,0:00:40.42,0:00:40.82,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}the {\c&H3A4AFF&}body.
+Dialogue: 0,0:00:41.39,0:00:41.91,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Soon {\c&HFFFFFF&}the {\c&HFFFFFF&}body
+Dialogue: 0,0:00:41.91,0:00:42.52,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}gets {\c&H2CD9FF&}back {\c&H2CD9FF&}up,
+Dialogue: 0,0:00:42.74,0:00:43.44,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}but {\c&HFFFFFF&}it's {\c&HFFFFFF&}not
+Dialogue: 0,0:00:43.44,0:00:43.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&HFFFFFF&}same {\c&HFFFFFF&}person
+Dialogue: 0,0:00:43.72,0:00:44.34,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}anymore.
+Dialogue: 0,0:00:44.68,0:00:45.40,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}It's {\c&HFFFFFF&}a {\c&H3A4AFF&}mindless
+Dialogue: 0,0:00:45.40,0:00:45.71,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}zombie.
+Dialogue: 0,0:00:46.23,0:00:46.55,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}The {\c&HFFFFFF&}researcher
+Dialogue: 0,0:00:46.55,0:00:46.71,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}whointerviewed
+Dialogue: 0,0:00:46.71,0:00:47.92,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}him {\c&HFFFFFF&}most
+Dialogue: 0,0:00:47.92,0:00:48.40,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}was {\c&HFFFFFF&}told {\c&HFFFFFF&}one
+Dialogue: 0,0:00:48.40,0:00:48.95,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}day:
+Dialogue: 0,0:00:49.35,0:00:49.68,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}"You're
+Dialogue: 0,0:00:49.68,0:00:50.28,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}infected."
+Dialogue: 0,0:00:50.82,0:00:51.47,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}And {\c&HFFFFFF&}the {\c&HFFFFFF&}very
+Dialogue: 0,0:00:51.47,0:00:52.06,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}next {\c&HFFFFFF&}morning,
+Dialogue: 0,0:00:52.35,0:00:53.05,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}he {\c&HFFFFFF&}became {\c&HFFFFFF&}the
+Dialogue: 0,0:00:53.05,0:00:53.62,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}doctor's
+Dialogue: 0,0:00:53.62,0:00:53.87,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}newest
+Dialogue: 0,0:00:53.87,0:00:54.44,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}patient.
+Dialogue: 0,0:00:55.11,0:00:56.03,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}So {\c&HFFFFFF&}if {\c&HFFFFFF&}a
+Dialogue: 0,0:00:56.03,0:00:56.25,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}strange
+Dialogue: 0,0:00:56.25,0:00:56.41,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}doctorever
+Dialogue: 0,0:00:56.41,0:00:57.28,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}tells {\c&HFFFFFF&}you
+Dialogue: 0,0:00:57.28,0:00:57.65,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}you're {\c&HFFFFFF&}sick,
+Dialogue: 0,0:00:57.87,0:00:58.23,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}don't {\c&H2CD9FF&}let {\c&H2CD9FF&}him
+Dialogue: 0,0:00:58.23,0:00:58.68,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}touch {\c&H2CD9FF&}you.
+Dialogue: 0,0:00:59.04,0:00:59.59,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}Because {\c&HFFFFFF&}his
+Dialogue: 0,0:00:59.59,0:00:59.96,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}cure
+Dialogue: 0,0:00:59.96,0:01:00.50,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&H3A4AFF&}death.
