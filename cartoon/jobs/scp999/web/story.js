@@ -14,14 +14,20 @@ const lerp = (a, b, t) => a + (b - a) * t, lerp3 = (a, b, t) => a.map((v, i) => 
 const q = (x, n = 2) => Math.round(x * 10 ** n) / 10 ** n;
 const base = { sunDisc: '#000000', sat: 1.0, gain: '#ffffff', lift: '#000000', waterDeep: '#1f4f7a', waterShal: '#3f7fa8', glint: '#dfefff' };
 export const LIGHTS = {
-  hall: { ...base, az: 90, el: 80, sky: '#c8d0dc', ground: '#4a4e56', hemi: 0.9, sun: '#e0e6f4', sunI: 1.0, fog: '#1a1e26', fogNear: 14, fogFar: 40, skyTop: '#0c0e14', skyHor: '#1a1e26', vig: 0.6, shadowExt: 10, sat: 0.9 },
-  play: { ...base, az: 120, el: 65, sky: '#fff4e0', ground: '#a88a6a', hemi: 1.1, sun: '#fff2d8', sunI: 1.2, fog: '#e8d8c0', fogNear: 18, fogFar: 50, skyTop: '#f0e0c8', skyHor: '#e8d8c0', vig: 0.3, shadowExt: 7, sat: 1.08 },
+  hall: { ...base, az: 90, el: 80, sky: '#b0b8c4', ground: '#30343a', hemi: 0.75, sun: '#e0e6f4', sunI: 1.0, fog: '#1a1e26', fogNear: 14, fogFar: 40, skyTop: '#0c0e14', skyHor: '#1a1e26', vig: 0.6, shadowExt: 10, sat: 0.9 },
+  play: { ...base, az: 120, el: 60, sky: '#d8c8b0', ground: '#4a3a2a', hemi: 0.82, sun: '#f0dcc0', sunI: 1.0, fog: '#2a2018', fogNear: 8, fogFar: 26, skyTop: '#0e0a08', skyHor: '#2a2018', vig: 0.62, shadowExt: 7, sat: 0.85 },
   arena: { ...base, az: 140, el: 70, sky: '#d0d8e4', ground: '#4a4c50', hemi: 1.0, sun: '#f4f6ff', sunI: 1.2, fog: '#1c1e24', fogNear: 22, fogFar: 60, skyTop: '#0e1014', skyHor: '#1c1e24', vig: 0.5, shadowExt: 12, sat: 0.95 },
   pink: { ...base, az: 140, el: 70, sky: '#ffb0e8', ground: '#4a2040', hemi: 1.0, sun: '#ffd0f4', sunI: 1.2, fog: '#2a0c24', fogNear: 18, fogFar: 50, skyTop: '#10040c', skyHor: '#2a0c24', vig: 0.55, shadowExt: 12, sat: 1.1 },
   red: { ...base, az: 120, el: 78, sky: '#ff8a7a', ground: '#3a0e0e', hemi: 0.9, sun: '#ffb0a0', sunI: 1.1, fog: '#2a0808', fogNear: 12, fogFar: 40, skyTop: '#100204', skyHor: '#2a0808', vig: 0.6, shadowExt: 10, sat: 1.05 },
-  cozy: { ...base, az: 230, el: 40, sky: '#ffd8a8', ground: '#3a2a3a', hemi: 1.0, sun: '#ffd8a0', sunI: 1.0, fog: '#1a1420', fogNear: 6, fogFar: 18, skyTop: '#06040a', skyHor: '#1a1420', vig: 0.6, shadowExt: 6, sat: 1.0 },
+  cozy: { ...base, az: 230, el: 40, sky: '#c8b8a0', ground: '#1a1420', hemi: 0.8, sun: '#e8c890', sunI: 0.85, fog: '#1a1420', fogNear: 6, fogFar: 18, skyTop: '#06040a', skyHor: '#1a1420', vig: 0.6, shadowExt: 6, sat: 1.0 },
 };
+// ---------- jump scares: [start frame, length, kind] ----------
+const JS = () => [[c(0, 3) - 2, 12, 'blob'], [c(9, 1) - 3, 12, 'croc'], [TOTAL - 16, 16, 'end']];
+export const jsAt = (f) => { for (const j of JS()) if (f >= j[0] && f < j[0] + j[1]) return { k: f - j[0], n: j[1], kind: j[2] }; return null; };
 export const lightFor = (S, f) => {
+  const J = jsAt(f); if (J) { const L = { ...LIGHTS[S.light] }; L.gain = '#ff9a8a'; L.sat = 0.6; L.vig = 0.85; L.hemi *= 0.8; return L; }
+  if (S.id === 'bed' && f >= TOTAL - 30) { const L = { ...LIGHTS.cozy }; L.hemi *= 0.35; L.sunI *= 0.3; return L; }
+  if (S.light === 'play') { const L = { ...LIGHTS.play }; const fl = ((f * 7919) % 97) < 4 ? 0.55 : 1; L.hemi *= fl; return L; }
   if (S.id === 'wave' && f < c(9, 1) - 2) return { ...LIGHTS.arena };
   return { ...LIGHTS[S.light] }; };
 const HALL = 60, PLAY = -90, AR = -60, BED = -140;
@@ -52,6 +58,11 @@ export const worldAt = (f) => {
       blob = { x: BED + lerp(0.2, 0.9, smooth(v)), z: lerp(0.9, 1.8, smooth(v)), ry: -2.2 * (1 - v) + -2.6 * v, face: f >= c(11, 2) ? 'happy' : 'blink', arms: f >= t3 ? [0.8, 1.6, -0.9] : f >= c(11, 1) ? [0.5, 2.4 + 0.3 * Math.sin(f * 0.25), 0] : [0, 0, 0], ...HOP(f, 0.08), hop: 0 };
       hearts = f >= t3 + 6 ? [BED + 0.9, 1.2, 1.8, 0.8] : null; break; }
   }
+  const J = jsAt(f);
+  if (J && J.kind !== 'croc') { const C = camAt(f); const d = [C.look[0] - C.pos[0], C.look[1] - C.pos[1], C.look[2] - C.pos[2]], L = Math.hypot(...d); const t = smooth(J.k / 4), dist2 = lerp(2.8, 1.55, t);
+    blob = { x: C.pos[0] + d[0] / L * dist2, y: C.pos[1] + d[1] / L * dist2 - 0.6, z: C.pos[2] + d[2] / L * dist2, s: 1.2, face: 'creepy', dark: true, arms: [0.9, 0.5, -1.2], sq: -0.2, ry: Math.atan2(-d[0], -d[2]) }; return { blob, croc, eat, hearts: null, zzz: null, ha: null, spark: null, wave, waveAt, lamp: 0.3, bedLamp: 0, acid }; }
+  if (J && J.kind === 'croc') { croc = CROC({ roar: 1, bite: 0, z: -2 + smooth(J.k / 5) * 1.4, nod: 0.2 }); }
+  if (S.id === 'bed' && f >= TOTAL - 30) bedLamp = (f % 3) ? 0.05 : 0.6;
   if (['hook', 'name', 'desc', 'candy', 'rescue', 'bed'].includes(S.id) && blob.x < 300 && !(S.id === 'candy' && f < c(5, 2) + 20)) { const C = camAt(f); blob.ry = Math.atan2(C.pos[0] - blob.x, C.pos[2] - (blob.z || 0)); }
   return { blob, croc, eat, hearts, zzz, ha, spark, wave, waveAt, lamp, bedLamp, acid };
 };
@@ -71,12 +82,14 @@ const camKeys = () => ({
   bed: [K(ls(11), [BED + 2.6, 1.7, 3.6], [BED - 0.6, 0.8, -0.2], 54), K(c(11, 2), [BED + 2.2, 1.2, 3.4], [BED + 0.3, 0.6, 0.9], 48), K(TOTAL - 1, [BED + 1.4, 0.9, 3.6], [BED + 0.9, 0.6, 1.8], 46)],
 });
 let CAMS = null;
-export const camAt = (f) => { CAMS = CAMS || camKeys(); const S = shotAt(f), Ks = CAMS[S.id]; let i = 0; while (i < Ks.length - 2 && f >= Ks[i + 1].f) i++;
+export const camAt = (f) => { CAMS = CAMS || camKeys(); const S = shotAt(f), Ks = CAMS[S.id];
+  const J = jsAt(f); if (J && J.kind === 'croc') { const s = (J.k % 2 ? 1 : -1) * 0.05 * (1 - J.k / J.n); return { pos: [AR + 0.3 + s, 1.25 + s, 5.6], look: [AR, 1.1, 2.0], fov: 42, roll: s * 60, flash: J.k < 2 ? 0.8 : 0 }; } let i = 0; while (i < Ks.length - 2 && f >= Ks[i + 1].f) i++;
   const a = Ks[i], b = Ks[i + 1]; const hard = b.f - a.f <= 1;
   const u = hard ? (f >= b.f ? 1 : 0) : smooth((f - a.f) / Math.max(1, b.f - a.f));
   const C = { pos: lerp3(a.pos, b.pos, u), look: lerp3(a.look, b.look, u), fov: lerp(a.fov, b.fov, u), roll: lerp(a.roll, b.roll, u) };
   C.pos[0] += 0.012 * Math.sin(f * 0.05); C.pos[1] += 0.01 * Math.sin(f * 0.07);
   const shake = (t0, n = 9, amp = 0.06) => { const k = f - t0; if (k >= 0 && k < n) { const s = amp * (1 - k / n) * (k % 2 ? 1 : -1); C.pos[0] += s; C.pos[1] += s * 0.6; C.roll += s * 40; } };
+  if (J) { shake(J.k > 0 ? f - J.k : f, 10, 0.07); if (J.k < 2) C.flash = 0.7; }
   if (S.id === 'test') shake(c(6, 3) - 2, 10, 0.06);
   if (S.id === 'fear') shake(S.a + 2, 14, 0.07);
   if (S.id === 'wave') { shake(c(9, 1) - 2, 10, 0.06); shake(c(9, 2) - 2, 16, 0.12); if (f >= c(9, 2) - 2 && f < c(9, 2) + 2) C.flash = 0.9; }

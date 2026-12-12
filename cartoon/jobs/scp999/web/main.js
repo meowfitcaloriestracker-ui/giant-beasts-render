@@ -420,7 +420,7 @@ const waveRing = add(new THREE.TorusGeometry(1, 0.18, 10, 48), fxM('#ff6ad8', 0.
 const waveDome = add(new THREE.SphereGeometry(1, 24, 16), fxM('#ffb0f0', 0.35), -60, 0, -2, world, { cast: false }); waveDome.userData.ndSkip = true;
 // ---------------- SCP-999 (original cartoon design): orange see-through slime dome with a happy face and stretchy pseudopods ----------------
 const blob = { root: new THREE.Group() }; world.add(blob.root);
-{ const jelly = new THREE.MeshToonMaterial({ gradientMap: grad, color: '#ff9a2a', transparent: true, opacity: 0.88 });
+{ const jelly = new THREE.MeshToonMaterial({ gradientMap: grad, color: '#ff9a2a', transparent: true, opacity: 0.88 }); blob.jelly = jelly;
   const core = toon({ color: '#ff7a10' });
   blob.body = add(new THREE.SphereGeometry(0.55, 28, 18), jelly, 0, 0.42, 0, blob.root); blob.body.scale.set(1, 0.78, 1);
   blob.core = add(new THREE.SphereGeometry(0.3, 16, 12), core, 0.05, 0.36, -0.05, blob.root); blob.core.scale.set(1, 0.7, 1);
@@ -430,6 +430,10 @@ const blob = { root: new THREE.Group() }; world.add(blob.root);
   blob.drawFace = (mode) => { fg.clearRect(0, 0, 256, 256); fg.fillStyle = '#2a1408';
     if (mode === 'sleep' || mode === 'blink') { fg.lineWidth = 10; fg.strokeStyle = '#2a1408'; for (const x of [84, 172]) { fg.beginPath(); fg.arc(x, 96, 22, 0.15 * Math.PI, 0.85 * Math.PI); fg.stroke(); } }
     else if (mode === 'wink') { fg.beginPath(); fg.ellipse(84, 96, 20, 26, 0, 0, 7); fg.fill(); fg.lineWidth = 10; fg.strokeStyle = '#2a1408'; fg.beginPath(); fg.arc(172, 104, 22, 1.15 * Math.PI, 1.85 * Math.PI); fg.stroke(); }
+    else if (mode === 'creepy') { fg.fillStyle = '#0a0202'; for (const x of [80, 176]) { fg.beginPath(); fg.ellipse(x, 92, 34, 42, x < 128 ? 0.25 : -0.25, 0, 7); fg.fill(); fg.fillStyle = '#ffffff'; fg.beginPath(); fg.arc(x, 98, 5, 0, 7); fg.fill(); fg.fillStyle = '#0a0202'; }
+      fg.beginPath(); fg.moveTo(36, 140); fg.quadraticCurveTo(128, 250, 220, 140); fg.quadraticCurveTo(128, 176, 36, 140); fg.fill();
+      fg.fillStyle = '#f4ead0'; for (let k = 0; k < 11; k++) { const x = 44 + k * 16.8, yt = 146 + Math.sin(k / 10 * Math.PI) * 20; fg.beginPath(); fg.moveTo(x, yt); fg.lineTo(x + 8, yt + 22); fg.lineTo(x + 16, yt); fg.fill(); const yb = 150 + Math.sin(k / 10 * Math.PI) * 62; fg.beginPath(); fg.moveTo(x, yb); fg.lineTo(x + 8, yb - 18); fg.lineTo(x + 16, yb); fg.fill(); }
+      fT.needsUpdate = true; return; }
     else { for (const x of [84, 172]) { fg.beginPath(); fg.ellipse(x, 96, 20, 26, 0, 0, 7); fg.fill(); fg.fillStyle = '#ffffff'; fg.beginPath(); fg.arc(x - 6, 86, 7, 0, 7); fg.fill(); fg.fillStyle = '#2a1408'; } }
     fg.fillStyle = 'rgba(255,90,110,.45)'; for (const x of [52, 204]) { fg.beginPath(); fg.ellipse(x, 138, 22, 13, 0, 0, 7); fg.fill(); }
     fg.fillStyle = '#2a1408'; fg.beginPath(); if (mode === 'laugh' || mode === 'wink') { fg.moveTo(80, 140); fg.quadraticCurveTo(128, 230, 176, 140); fg.closePath(); fg.fill(); fg.fillStyle = '#ff6a7a'; fg.beginPath(); fg.ellipse(128, 182, 24, 14, 0, 0, 7); fg.fill(); }
@@ -450,6 +454,7 @@ function blobPose(P, f) {
   const al = P.arms || [0, 0, 0]; blob.arms.forEach((a) => { const L = Math.max(0.001, al[0]); a.g.visible = al[0] > 0.02; a.seg.scale.set(1, L, 1); a.seg.position.y = L / 2; a.tip.position.y = L;
     a.g.rotation.set(d(al[2], 0) + 0.15 * Math.sin(f * 0.6 + a.s) * d(P.wiggle, 0), 0, -a.s * d(al[1], 1.0)); });
   const m = P.face || 'happy'; if (m !== blob._m) { blob._m = m; blob.drawFace(m); }
+  blob.jelly.color.set(P.dark ? '#b84a08' : '#ff9a2a');
 }
 const LIT = [];
 
@@ -754,7 +759,7 @@ function drawActors(list, cam) {
   });
 }
 
-const helmetState = (h) => { return; return; return; return; return; return; return; return; return; return;
+const helmetState = (h) => { return; return; return; return; return; return; return; return; return; return; return;
   helmet.visible = !!h; if (!h) return;
   helmet.position.set(h.x, h.y, h.z); helmet.rotation.set(h.rx || 0, h.ry || 0, h.rz || 0); helmet.scale.setScalar(h.s || 0.17);
 };

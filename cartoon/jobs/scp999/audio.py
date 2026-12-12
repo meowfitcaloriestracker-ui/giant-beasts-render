@@ -22,17 +22,23 @@ def slam():         # heavy steel door
 # ---------- music: playful music-box + plucked bass (cute), turns tense in the arena, warm lullaby at the end ----------
 mus = np.zeros(N, np.float32)
 t_ar = F(ls(6)); t_bed = F(ls(11))
-mel = [72, 76, 79, 76, 74, 77, 81, 77, 72, 76, 79, 84, 83, 79, 76, 74]
+mel = [72, 75, 79, 75, 74, 77, 80, 77, 72, 75, 79, 84, 83, 79, 75, 71]   # minor, music-box gone wrong
 bed = np.zeros(N, np.float32)
 for k, tk in enumerate(np.arange(0.2, t_ar, 0.25)):
     if k % 2 == 0: place(bed, pluck(midi(mel[(k // 2) % 16]), 0.6, 0.25) * 0.28, tk)
     if k % 4 == 0: place(bed, pluck(midi([48, 53, 55, 48][(k // 4) % 4]), 0.5, 0.4) * 0.3, tk)
 drone = (np.sin(2 * np.pi * 55 * t) * 0.4 + np.sin(2 * np.pi * 55.5 * t) * 0.3) * np.clip((t - t_ar) / 0.3, 0, 1) * np.clip((F(ls(10)) - t) / 0.3, 0, 1)
 for k, tk in enumerate(np.arange(t_ar, F(ls(10)), 0.6)): place(bed, drum('kick') * 0.35, tk)
-lull = [76, 74, 72, 74, 76, 76, 76, 74, 74, 74, 76, 79, 79]
+lull = [75, 74, 72, 74, 75, 75, 75, 74, 74, 74, 75, 78, 78]
 for k, tk in enumerate(np.arange(t_bed + 0.2, N / SR - 0.3, 0.42)): place(bed, pluck(midi(lull[k % 13]), 1.2, 0.2) * 0.3, tk)
 for k, tk in enumerate(np.arange(F(ls(10)), t_bed, 0.3)): place(bed, pluck(midi([72, 76, 79][k % 3]), 0.4, 0.3) * 0.25, tk)
-mus += (bed + drone) * np.clip(t / 0.6, 0, 1)
+low = (np.sin(2 * np.pi * 46 * t) * 0.35 + np.sin(2 * np.pi * 46.7 * t) * 0.3 + lp(rng.standard_normal(N).astype(np.float32), 300) * 0.2) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.11 * t))
+detune = np.zeros(N, np.float32); place(detune, (bed[:N] * 0.0), 0)
+mus += (bed * 0.85 + drone + low * 0.8) * np.clip(t / 0.6, 0, 1)
+# jump scares: 0.45 s of silence before each, then a hit
+JSF = [c(0, 3) - 2, c(9, 1) - 3, TOT - 16]
+for jf in JSF:
+    tj = F(jf); gap = (t > tj - 0.45) & (t < tj + 0.6); mus[gap] *= 0.08
 def giggle(d=1.2, f0=420):
     n = int(d * SR); tt = np.arange(n) / SR; env_ = (np.sin(2 * np.pi * 6.5 * tt) > 0.2).astype(np.float32) * np.sin(np.pi * tt / d)
     x = np.sin(2 * np.pi * np.cumsum(f0 + 60 * np.sin(2 * np.pi * 6.5 * tt)) / SR) + 0.3 * np.sin(4 * np.pi * np.cumsum(np.full(n, f0)) / SR)
@@ -55,6 +61,12 @@ place(sfx, pop() * 0.4, F(c(9, 0))); place(sfx, roar() * 0.8, F(c(9, 1)) - 0.05)
 place(sfx, buzzer() * 0.3, F(ls(10))); 
 for k in range(6): place(sfx, boing() * 0.35, F(ls(10)) + 0.2 + k * 0.4)
 place(sfx, tada() * 0.4, F(c(10, 2)))
-place(sfx, crickets(2.0) * 0.2, F(ls(11)) + 0.1); place(sfx, giggle(0.8, 520) * 0.4, F(c(11, 3)))
+place(sfx, crickets(2.0) * 0.2, F(ls(11)) + 0.1)
+def scare_hit():
+    n = int(1.2 * SR); tt = np.arange(n) / SR
+    x = (rng.standard_normal(n) * np.exp(-tt * 5) * 0.8 + np.sin(2 * np.pi * (900 - 500 * tt) * tt) * np.exp(-tt * 3) * 0.6 + np.sin(2 * np.pi * 55 * tt) * np.exp(-tt * 2) * 0.8)
+    return np.tanh(2.5 * x).astype(np.float32)
+for jf in JSF:
+    place(sfx, scare_hit() * 1.0, F(jf)); place(sfx, screech() * 0.6, F(jf) + 0.02); place(sfx, sting() * 0.8, F(jf))
 def wr(p, x): x = np.clip(x[: int(DUR * SR)], -1, 1); w = wave.open(p, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x * 32767).astype(np.int16).tobytes()); w.close()
 wr('music.wav', mus / (np.abs(mus).max() + 1e-6) * 0.8); wr('sfx.wav', sfx / (np.abs(sfx).max() + 1e-6) * 0.9); print('stems', LANG, DUR)
