@@ -43,7 +43,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: playwright
-        run: npm i --no-save --no-audit --no-fund playwright@1.63.0 && npx playwright install --with-deps chromium
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list* /etc/apt/sources.list.d/*microsoft* || true
+          npm i --no-save --no-audit --no-fund playwright@1.63.0
+          for i in 1 2 3; do npx playwright install --with-deps chromium && break; echo "retry $i"; sleep 10; done
       - name: render slice
         run: |
           T=${{ needs.prep.outputs.total }}; S=${{ matrix.slice }}; N=$NSLICES
