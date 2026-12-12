@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Kanit ExtraBold,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,11,5,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:01.66,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ใน{\c&HFFFFFF&}มูลนิธิ{\c&HFFFFFF&}ที่
+Dialogue: 0,0:00:01.66,0:00:02.26,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เต็มไปด้วย
+Dialogue: 0,0:00:02.26,0:00:03.13,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}สัตว์ประหลาด
+Dialogue: 0,0:00:03.13,0:00:03.94,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}มี {\c&HFFFFFF&}SCP {\c&HFFFFFF&}ตัว
+Dialogue: 0,0:00:03.94,0:00:04.41,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}หนึ่ง
+Dialogue: 0,0:00:04.41,0:00:04.88,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ที่{\c&HFFFFFF&}ทุกคน
+Dialogue: 0,0:00:04.88,0:00:05.38,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}อยาก{\c&H2CD9FF&}เจอ
+Dialogue: 0,0:00:05.86,0:00:06.32,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}มัน{\c&HFFFFFF&}คือ {\c&HFFFFFF&}SCP-
+Dialogue: 0,0:00:06.32,0:00:07.31,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}999
+Dialogue: 0,0:00:07.31,0:00:09.05,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ก้อน{\c&H2CD9FF&}เจลลี่{\c&H2CD9FF&}จั๊กจี้
+Dialogue: 0,0:00:09.05,0:00:09.90,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ระดับ{\c&HFFFFFF&}เซฟ
+Dialogue: 0,0:00:09.90,0:00:10.72,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ปลอดภัย{\c&H2CD9FF&}สุด{\c&H2CD9FF&}ๆ
+Dialogue: 0,0:00:11.12,0:00:11.25,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}มัน{\c&HFFFFFF&}คือ{\c&H2CD9FF&}ก้อน
+Dialogue: 0,0:00:11.25,0:00:11.52,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}เมือก{\c&H2CD9FF&}สีส้ม{\c&H2CD9FF&}ใส
+Dialogue: 0,0:00:11.52,0:00:13.65,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}หนัก{\c&HFFFFFF&}ราว{\c&H2CD9FF&}ห้าสิบ
+Dialogue: 0,0:00:13.65,0:00:14.99,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}สี่{\c&H2CD9FF&}กิโล
+Dialogue: 0,0:00:14.99,0:00:15.57,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เนื้อ{\c&HFFFFFF&}หนืด{\c&HFFFFFF&}ๆ
+Dialogue: 0,0:00:15.57,0:00:16.15,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เหมือน{\c&H2CD9FF&}เนย{\c&H2CD9FF&}ถั่ว
+Dialogue: 0,0:00:16.67,0:00:17.61,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}นิสัย{\c&HFFFFFF&}ของ{\c&HFFFFFF&}มัน
+Dialogue: 0,0:00:17.61,0:00:18.31,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เหมือน{\c&H2CD9FF&}ลูก{\c&H2CD9FF&}หมา
+Dialogue: 0,0:00:18.31,0:00:18.90,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ขี้อ้อน
+Dialogue: 0,0:00:18.90,0:00:19.55,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เจอ{\c&HFFFFFF&}ใคร{\c&HFFFFFF&}ก็
+Dialogue: 0,0:00:19.55,0:00:20.14,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}เข้าไป{\c&H2CD9FF&}กอด
+Dialogue: 0,0:00:20.89,0:00:21.51,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}แค่{\c&HFFFFFF&}มัน{\c&HFFFFFF&}แตะ
+Dialogue: 0,0:00:21.51,0:00:22.14,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ตัว
+Dialogue: 0,0:00:22.14,0:00:22.80,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}คุณ{\c&HFFFFFF&}จะ{\c&HFFFFFF&}รู้สึก
+Dialogue: 0,0:00:22.80,0:00:23.53,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}มีความสุข
+Dialogue: 0,0:00:23.53,0:00:24.46,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}จน{\c&H2CD9FF&}หยุด{\c&H2CD9FF&}หัวเราะ
+Dialogue: 0,0:00:24.46,0:00:24.93,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ไม่{\c&H2CD9FF&}ได้
+Dialogue: 0,0:00:25.61,0:00:26.22,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}อาหาร{\c&HFFFFFF&}โปรด
+Dialogue: 0,0:00:26.22,0:00:27.06,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ของ{\c&HFFFFFF&}มัน{\c&HFFFFFF&}คือ
+Dialogue: 0,0:00:27.06,0:00:27.80,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ลูกอม
+Dialogue: 0,0:00:27.80,0:00:28.83,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}กับ{\c&H2CD9FF&}ขนมหวาน
+Dialogue: 0,0:00:29.09,0:00:31.48,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}วันหนึ่ง
+Dialogue: 0,0:00:31.48,0:00:31.96,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}นักวิจัย{\c&HFFFFFF&}จับ{\c&HFFFFFF&}มัน
+Dialogue: 0,0:00:31.96,0:00:32.25,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ไป{\c&HFFFFFF&}อยู่{\c&HFFFFFF&}ห้อง
+Dialogue: 0,0:00:32.25,0:00:32.60,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เดียว{\c&HFFFFFF&}กับ
+Dialogue: 0,0:00:32.60,0:00:33.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}SCP- {\c&H3A4AFF&}682
+Dialogue: 0,0:00:33.36,0:00:34.33,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}กิ้งก่า{\c&HFFFFFF&}ที่{\c&H3A4AFF&}ฆ่า
+Dialogue: 0,0:00:34.33,0:00:34.94,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}ไม่{\c&H3A4AFF&}ตาย
+Dialogue: 0,0:00:34.94,0:00:35.85,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ทุกคน{\c&HFFFFFF&}คิด{\c&HFFFFFF&}ว่า
+Dialogue: 0,0:00:35.85,0:00:36.43,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}มัน{\c&HFFFFFF&}ต้อง{\c&H3A4AFF&}โดน
+Dialogue: 0,0:00:36.43,0:00:36.90,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}ฉีก{\c&H3A4AFF&}เป็น{\c&H3A4AFF&}ชิ้นๆ
+Dialogue: 0,0:00:36.90,0:00:37.34,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}แน่
+Dialogue: 0,0:00:37.65,0:00:38.80,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}แต่ {\c&HFFFFFF&}682 {\c&HFFFFFF&}กลับ
+Dialogue: 0,0:00:38.80,0:00:39.48,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}โดน{\c&H2CD9FF&}จั๊กจี้
+Dialogue: 0,0:00:39.48,0:00:40.58,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}จน{\c&H2CD9FF&}หัวเราะ{\c&H2CD9FF&}ลั่น
+Dialogue: 0,0:00:40.58,0:00:41.07,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}แล้ว{\c&H2CD9FF&}หลับ{\c&H2CD9FF&}ไป
+Dialogue: 0,0:00:41.07,0:00:41.88,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}พร้อม{\c&H2CD9FF&}รอยยิ้ม
+Dialogue: 0,0:00:42.62,0:00:43.02,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}แต่{\c&HFFFFFF&}พอ{\c&HFFFFFF&}เอา
+Dialogue: 0,0:00:43.02,0:00:43.97,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}เจลลี่{\c&HFFFFFF&}ออก{\c&HFFFFFF&}ไป
+Dialogue: 0,0:00:43.97,0:00:44.85,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}682 {\c&HFFFFFF&}ก็{\c&H3A4AFF&}ตื่นขึ้น
+Dialogue: 0,0:00:44.85,0:00:45.30,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}มา
+Dialogue: 0,0:00:45.52,0:00:46.23,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ปล่อย{\c&H3A4AFF&}คลื่น{\c&H3A4AFF&}พลัง
+Dialogue: 0,0:00:46.23,0:00:46.85,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H3A4AFF&}บ้าคลั่ง
+Dialogue: 0,0:00:46.85,0:00:47.58,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ใส่{\c&HFFFFFF&}ทั้ง{\c&HFFFFFF&}ห้อง
+Dialogue: 0,0:00:47.94,0:00:48.45,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}และ{\c&HFFFFFF&}คน{\c&HFFFFFF&}ที่
+Dialogue: 0,0:00:48.45,0:00:49.01,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}รีบ{\c&HFFFFFF&}เข้าไป{\c&HFFFFFF&}ช่วย
+Dialogue: 0,0:00:49.01,0:00:49.88,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ทุกคน{\c&HFFFFFF&}ออกมา
+Dialogue: 0,0:00:49.88,0:00:50.42,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ก็{\c&HFFFFFF&}คือ
+Dialogue: 0,0:00:50.79,0:00:51.51,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}เจ้า{\c&H2CD9FF&}ก้อน{\c&H2CD9FF&}เจลลี่
+Dialogue: 0,0:00:51.51,0:00:51.98,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}ตัว{\c&H2CD9FF&}นี้
+Dialogue: 0,0:00:52.43,0:00:53.50,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}คืนนี้{\c&HFFFFFF&}ก่อน{\c&HFFFFFF&}นอน
+Dialogue: 0,0:00:53.50,0:00:54.42,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ถ้า{\c&HFFFFFF&}รู้สึก{\c&HFFFFFF&}เหงา
+Dialogue: 0,0:00:54.70,0:00:55.38,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}ลอง{\c&HFFFFFF&}คิดถึง{\c&H2CD9FF&}ก้อน
+Dialogue: 0,0:00:55.38,0:00:56.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}เจลลี่{\c&H2CD9FF&}สีส้ม{\c&HFFFFFF&}ตัว
+Dialogue: 0,0:00:56.36,0:00:56.62,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}นี้
+Dialogue: 0,0:00:56.91,0:00:57.49,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&HFFFFFF&}มัน{\c&HFFFFFF&}อาจ{\c&HFFFFFF&}กำลัง
+Dialogue: 0,0:00:57.49,0:00:58.04,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}รอ{\c&H2CD9FF&}กอด{\c&H2CD9FF&}คุณ
+Dialogue: 0,0:00:58.04,0:00:58.36,Pop,,0,0,0,,{\an5\pos(540,1180)\fscx70\fscy70\t(0,70,\fscx108\fscy108)\t(70,140,\fscx100\fscy100)}{\c&H2CD9FF&}อยู่
